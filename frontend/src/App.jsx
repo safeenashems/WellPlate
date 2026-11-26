@@ -17,7 +17,7 @@ import UserLayout from "./layouts/UserLayout";
 
 // Admin Pages
 import AdminOverview from "./pages/admin/OverviewPage-Admin";
-import ManageRecipes from "./pages/admin/ManageRecipesPage";
+import ManageRecipes from "./pages/admin/manageRecipesPage";
 import ManageUsers from "./pages/admin/ManageUsersPage";
 //import ManageCategories from "./pages/admin/CategoriesPage";
 import ManageCuisines from "./pages/admin/CuisinesPage";
