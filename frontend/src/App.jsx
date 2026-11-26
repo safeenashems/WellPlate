@@ -18,7 +18,7 @@ import UserLayout from "./layouts/UserLayout";
 // Admin Pages
 import AdminOverview from "./pages/admin/OverviewPage-Admin";
 import ManageRecipes from "./pages/admin/manageRecipesPage";
-import ManageUsers from "./pages/admin/ManageUsersPage";
+import ManageUsers from "./pages/admin/manageUsersPage";
 //import ManageCategories from "./pages/admin/CategoriesPage";
 import ManageCuisines from "./pages/admin/CuisinesPage";
 import ManageDietTypes from "./pages/admin/DietTypesPage";
@@ -30,7 +30,7 @@ import Favourites from "./pages/user/FavouriteRecipes";
 
 //import UserDiseases from "./pages/user/UserDiseases";
 // import UserDashboard from "./pages/user/UserDashboard";
-// import viewRecipes from "./pages/user/favouriteRecipes";
+// import viewRecipes from "./pages/user/FavouriteRecipes";
 
 import "./App.css";
 
