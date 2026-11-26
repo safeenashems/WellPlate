@@ -48,7 +48,7 @@ const RecipeDetails = () => {
       <Card sx={{ maxWidth: 700, margin: "auto", boxShadow: 3, borderRadius: 3, padding: 2, backgroundColor: "#fff8e1" }}>
         <CardMedia
           component="img"
-          image={recipe.mainImage ? `http://localhost:5000/uploads/${recipe.mainImage}` : "https://www.motherskitchennepal.com/wp-content/uploads/2018/06/default-food.png"}
+          image={recipe.mainImage ? `${import.meta.env.VITE_API_URL}/uploads/${recipe.mainImage}` : "https://www.motherskitchennepal.com/wp-content/uploads/2018/06/default-food.png"}
           alt={recipe.title}
           sx={{ width: "100%", height: 250, objectFit: "contain", borderRadius: 2 }}
         />

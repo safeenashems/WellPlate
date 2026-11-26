@@ -123,7 +123,7 @@ const recipes = forceCustomList ? externalRecipes : recipesFromStore;
                   component="img"
                   image={
                     recipe.mainImage
-                      ? `http://localhost:5000/uploads/${recipe.mainImage}`
+                      ? `${import.meta.env.VITE_API_URL}/uploads/${recipe.mainImage}`
                       : "https://www.motherskitchennepal.com/wp-content/uploads/2018/06/default-food.png"
                   }
                   alt={recipe.title}
