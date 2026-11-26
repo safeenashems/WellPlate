@@ -7,7 +7,7 @@ import Home from "./pages/Home";
 import About from "./pages/About";
 import Body from "./components/Body";
 import RecipeDetails from "./pages/RecipeDetails";
-import Footer from "./components/footer";
+import Footer from "./components/Footer";
 
 import RegisterPage from "./pages/RegisterPage";
 import LoginPage from "./pages/LoginPage";
