@@ -49,7 +49,7 @@ function RegisterPage() {
     }
 
     try {
-      const res = await axios.post("${import.meta.env.VITE_API_URL}/api/auth/register", {
+      const res = await axios.post(`${import.meta.env.VITE_API_URL || "https://wellplate-backend.onrender.com"}/api/auth/register`, {
         name: fullName,
         mobile,
         password,

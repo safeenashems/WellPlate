@@ -6,7 +6,7 @@ export const fetchCuisines = createAsyncThunk(
     "recipes/fetchCuisines",
     async (_, { rejectWithValue }) => {
         try {
-            const response = await axios.get("${import.meta.env.VITE_API_URL}/api/cuisines");
+            const response = await axios.get(`${import.meta.env.VITE_API_URL}/api/cuisines`);
           //  console.log("✅ API Response (Cuisines):", response.data);  
             return response.data;
         } catch (error) {
@@ -75,7 +75,7 @@ export const addRecipe = createAsyncThunk(
     try {
       const token = localStorage.getItem("token"); // Get the token from localStorage
       const response = await axios.post(
-        "${import.meta.env.VITE_API_URL}/api/recipes",
+        `${import.meta.env.VITE_API_URL}/api/recipes`,
         newRecipeData,
         {
           headers: {
@@ -142,7 +142,7 @@ export const updateRecipe = createAsyncThunk(
       try {
         const token = localStorage.getItem("token"); // Or wherever you store it
   
-        const response = await axios.get("${import.meta.env.VITE_API_URL}/api/admin/dashboard-summary", {
+        const response = await axios.get(`${import.meta.env.VITE_API_URL}/api/admin/dashboard-summary`, {
           headers: {
             Authorization: `Bearer ${token}`,
           },

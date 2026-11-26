@@ -37,7 +37,7 @@ const UserManagement = () => {
     }
 
     try {
-        const res = await axios.get("${import.meta.env.VITE_API_URL}/api/users", {
+        const res = await axios.get(`${import.meta.env.VITE_API_URL}/api/users`, {
         headers: {
           Authorization: `Bearer ${token}`,
         },
@@ -70,7 +70,7 @@ const UserManagement = () => {
     setMessage("");
     try {
      
-      await axios.put("${import.meta.env.VITE_API_URL}/api/users/promote", { mobile },
+      await axios.put(`${import.meta.env.VITE_API_URL}/api/users/promote`, { mobile },
         {
           headers: {
             Authorization: `Bearer ${token}`,

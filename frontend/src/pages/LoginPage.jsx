@@ -34,7 +34,7 @@ import {
   
       try {
   const res = await fetch(
-    `${import.meta.env.VITE_API_URL}/api/auth/login`,
+    `${import.meta.env.VITE_API_URL || "https://wellplate-backend.onrender.com"}/api/auth/login`,
     {
       method: "POST",
       headers: {
@@ -49,7 +49,11 @@ import {
           if (data.errors) {
             setError(data.errors[0].msg);
           } else {
-            setError(data.error || "Login failed");
+            setError(
+                    typeof data.error === "string"
+                      ? data.error
+                      : data.error?.message || data.message || "Login failed"
+                  );
           }
         } else {
           setSuccess("Login successful!");
