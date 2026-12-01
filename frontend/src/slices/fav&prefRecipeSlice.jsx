@@ -2,21 +2,21 @@ import { createSlice, createAsyncThunk } from "@reduxjs/toolkit";
 import axios from "axios";
 
 export const fetchFavorites = createAsyncThunk("favorites/fetchFavorites", async () => {
-  const res = await axios.get("/api/favorites", {
+  const res = await axios.get(`${import.meta.env.VITE_API_URL}/api/favorites`, {
     headers: { Authorization: `Bearer ${localStorage.getItem("token")}` },
   });
   return res.data.favorites.map((recipe) => recipe._id);
 });
 
 export const addFavorite = createAsyncThunk("favorites/addFavorite", async (recipeId) => {
-  await axios.post(`/api/favorites/${recipeId}`, {}, {
+  await axios.post(`${import.meta.env.VITE_API_URL}/api/favorites/${recipeId}`, {}, {
     headers: { Authorization: `Bearer ${localStorage.getItem("token")}` },
   });
   return recipeId;
 });
 
 export const removeFavorite = createAsyncThunk("favorites/removeFavorite", async (recipeId) => {
-  await axios.delete(`/api/favorites/${recipeId}`, {
+  await axios.delete(`${import.meta.env.VITE_API_URL}/api/favorites/${recipeId}`, {
     headers: { Authorization: `Bearer ${localStorage.getItem("token")}` },
   });
   return recipeId;
